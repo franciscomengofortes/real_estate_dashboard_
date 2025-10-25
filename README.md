@@ -1,7 +1,7 @@
 # Matosinhos Real-Estate Dashboard (Voilá)
 
 Launch with Binder + Voilá (replace user/repo):
-https://mybinder.org/v2/gh/YOURUSER/YOURREPO/HEAD?urlpath=voila/render/dashboard.ipynb
+https://mybinder.org/v2/gh/franciscomengofortes/real_estate_dashboard_/HEAD?urlpath=voila/render/dashboard.ipynb
 
 ## Files
 - `dashboard.ipynb` — interactive dashboard notebook
