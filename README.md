@@ -1,12 +1,19 @@
-# Matosinhos Real-Estate Dashboard (Voilá)
+# Matosinhos Real-Estate Dashboard (Voilá, Upload-Only)
 
-Launch with Binder + Voilá (replace user/repo):
-https://mybinder.org/v2/gh/franciscomengofortes/real_estate_dashboard_/HEAD?urlpath=voila/render/dashboard.ipynb
+**This app does not load from any local default path.**  
+You must upload your Excel file at runtime.
 
-## Files
-- `dashboard.ipynb` — interactive dashboard notebook
-- `requirements.txt` — dependencies for Binder/Voilá
+## 🚀 Launch with Binder + Voilá
+Replace `YOURUSER` and `YOURREPO`:
+```
+https://mybinder.org/v2/gh/YOURUSER/YOURREPO/HEAD?urlpath=voila/render/dashboard.ipynb
+```
 
-## Notes
-- Upload your Excel file in the app or place it in the repo and set `DEFAULT_PATH` accordingly.
-- Expected sheet name: `Geral`.
+## 📂 Files in this repo
+- `dashboard.ipynb` — interactive dashboard notebook (upload-only)
+- `requirements.txt` — dependencies pinned for Binder/Voilá
+- `voila.json` — shows traceback if an error occurs (useful for debugging)
+
+## 📊 Data requirements
+- Upload an `.xlsx` file with a sheet named **`Geral`**.
+- Columns used (if present): `Preço`, `Preço m²`, `Área Bruta`, `Área Útil`, `Tipologia`, `Localização`, `Moradia`.
